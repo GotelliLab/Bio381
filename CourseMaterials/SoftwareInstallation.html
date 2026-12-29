@@ -30,97 +30,6 @@ document.addEventListener('DOMContentLoaded', function(e) {
 </script>
 
 
-<style type="text/css">code{white-space: pre;}</style>
-<style type="text/css" data-origin="pandoc">
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-{ counter-reset: source-line 0; }
-pre.numberSource code > span
-{ position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-{ content: counter(source-line);
-position: relative; left: -1em; text-align: right; vertical-align: baseline;
-border: none; display: inline-block;
--webkit-touch-callout: none; -webkit-user-select: none;
--khtml-user-select: none; -moz-user-select: none;
--ms-user-select: none; user-select: none;
-padding: 0 4px; width: 4em;
-color: #aaaaaa;
-}
-pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
-div.sourceCode
-{ }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
-code span.al { color: #ff0000; font-weight: bold; } 
-code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
-code span.at { color: #7d9029; } 
-code span.bn { color: #40a070; } 
-code span.bu { color: #008000; } 
-code span.cf { color: #007020; font-weight: bold; } 
-code span.ch { color: #4070a0; } 
-code span.cn { color: #880000; } 
-code span.co { color: #60a0b0; font-style: italic; } 
-code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
-code span.do { color: #ba2121; font-style: italic; } 
-code span.dt { color: #902000; } 
-code span.dv { color: #40a070; } 
-code span.er { color: #ff0000; font-weight: bold; } 
-code span.ex { } 
-code span.fl { color: #40a070; } 
-code span.fu { color: #06287e; } 
-code span.im { color: #008000; font-weight: bold; } 
-code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
-code span.kw { color: #007020; font-weight: bold; } 
-code span.op { color: #666666; } 
-code span.ot { color: #007020; } 
-code span.pp { color: #bc7a00; } 
-code span.sc { color: #4070a0; } 
-code span.ss { color: #bb6688; } 
-code span.st { color: #4070a0; } 
-code span.va { color: #19177c; } 
-code span.vs { color: #4070a0; } 
-code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
-
-a.sourceLine {
-pointer-events: auto;
-}
-</style>
-<script>
-// apply pandoc div.sourceCode style to pre.sourceCode instead
-(function() {
-  var sheets = document.styleSheets;
-  for (var i = 0; i < sheets.length; i++) {
-    if (sheets[i].ownerNode.dataset["origin"] !== "pandoc") continue;
-    try { var rules = sheets[i].cssRules; } catch (e) { continue; }
-    for (var j = 0; j < rules.length; j++) {
-      var rule = rules[j];
-      // check if there is a div.sourceCode rule
-      if (rule.type !== rule.STYLE_RULE || rule.selectorText !== "div.sourceCode") continue;
-      var style = rule.style.cssText;
-      // check if color or background-color is set
-      if (rule.style.color === '' && rule.style.backgroundColor === '') continue;
-      // replace div.sourceCode by a pre.sourceCode rule
-      sheets[i].deleteRule(j);
-      sheets[i].insertRule('pre.sourceCode{' + style + '}', j);
-    }
-  }
-})();
-</script>
 
 
 
@@ -157,7 +66,7 @@ code span.ot { color: #007020; }
 <div class="header-title-wrap">
 <h1 class="title toc-ignore entry-title">Software Installation</h1>
 <h3 class="author">Biology 6100 - Computational Biology</h3>
-<h3 class="date">Spring 2025</h3>
+<h3 class="date">Spring 2027</h3>
 </div><!-- /.header-title-wrap -->
 </header>
 
@@ -180,14 +89,13 @@ the installer and running it. The installer will go through a number of
 steps. Always use the complete installation with the default choices at
 each step.</p>
 <p>Installing new software can sometimes be tricky. If you run into any
-issues please contact me or George, and we should be able to help you
+issues please contact me or Gwen, and we should be able to help you
 out.</p>
 <div id="detailed-installation-instructions" class="section level2">
 <h2>Detailed Installation Instructions</h2>
 <p>Lauren Ash (the original TA for Computational Biology) has graciously
-provided a much more detailed set of instructions for installing the
-software that you will need. If you are having any troubles, consult
-this page</p>
+provided a detailed set of instructions for installing the software that
+you will need:</p>
 <p><a href="Installation_Instructions.html">Lauren’s Installation
 Instructions</a></p>
 </div>
@@ -235,45 +143,12 @@ Mac OS installer. The latest version of RStudio (6 January 2024) is
 RStudio 2023.12.0</p>
 <p><a href="https://www.rstudio.com/products/rstudio/download/">download
 R Studio</a></p>
-<p>If you already have R and RStudio installed, you will definitely need
-to update them so that everything will work properly. Although it is
-relatively easy to update R, one minor headache is that it does not
-update all of your packages and libraries, which then have to be
-reloaded each time you initially use them. Here is an older post post
-that shows you how to update R and reload all of your previous packages
-automatically:</p>
-<p><a href="https://www.r-bloggers.com/updating-r/" class="uri">https://www.r-bloggers.com/updating-r/</a></p>
-<p>If you have some experience with R already, you may want to try this,
-although it did not work for me the last time I tried it (04 January
-2020). Since then, I have decided it is simpler to just reload the
-packages I need after a fresh installation. In some cases older packages
-were defunct, have been upgraded and migrated to CRAN (the official
-repository for packages), or I am just not using them anymore. So I
-treat the upgrade of R as a sprimg cleaning, and then just re-install
-packages as I need them. Please check with me or George if you are
-having trouble.</p>
-<p>Also, you can run into minor snags (especially with
-<code>ggplot2</code>) if your packages have not been updated in a long
-time. From the console, enter this:</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" tabindex="-1"></a><span class="fu">update.packages</span>(<span class="at">checkBuilt=</span><span class="cn">TRUE</span>, <span class="at">ask=</span><span class="cn">FALSE</span>)</span></code></pre></div>
-</div>
-<div id="installing-latex-and-other-useful-packages" class="section level2">
-<h2>Installing LaTeX and other useful packages</h2>
-<p>LaTeX (pronounced “la-tech”) is a typesetting language that renders
-plain text to a pdf, and is used by RStudio (and other programs). In the
-past, getting LaTeX installed properly was a major hair-pulling exercise
-during the first week of class, particularly for older Windows
-machines.</p>
-<p>Fortunately, life got a lot easier a few years ago with the release
-of the <code>tinytex</code> R package by Yihui Xi. We only need to use
-this package once to install LaTeX. Two other R packages that we will
-use frequently are <code>tidyverse</code> and <code>patchwork</code>.
-All three packages are now available on CRAN.</p>
 <p>If you already know how to install packages in R (either by issuing
 commands from the original R terminal or through the GUI in RStudio), go
-ahead and install <code>tinytex</code>, <code>tidyverse</code>, and
-<code>patchwork</code>. If you don’t know how to install R packages,
-please contact me or George, and we will step you through it.</p>
+ahead and install <code>ggplot2</code>, <code>tinytex</code>,
+<code>tidyverse</code>, and <code>patchwork</code>. If you don’t know
+how to install R packages, please contact me or Gwen, and we will step
+you through it.</p>
 </div>
 <div id="text-editors" class="section level2">
 <h2>Text editors</h2>
