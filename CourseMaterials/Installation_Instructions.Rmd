@@ -76,6 +76,6 @@ tinytex::install_tinytex()
 
 For these tasks, I have built with AI a step-by-step guide which you can get here:
 
-https://gotellilab.github.io/Bio381/CourseMaterials/Connect_GitHub_to_RStudio_SetUp_Guide.pdf
+https://gotellilab.github.io/Bio381/CourseMaterials/ConnectGitHubtoRStudioSetUpGuide.pdf
 
 Follow these instructions to get started. If you run into any snags, don't fret. We will get these issues sorted out in lab or in office hours during the first week of class.
