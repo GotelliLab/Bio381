@@ -1,7 +1,7 @@
 ---
 title: "Biology 6100 - Computational Biology"
 author: "Course Syllabus"
-date: "Spring 2025"
+date: "Spring 2027"
 output:
   html_document: 
     highlight: tango
@@ -24,9 +24,9 @@ ___
 [ngotelli@uvm.edu](mailto:ngotelli@uvm.edu)   
 By appointment, in-person meetings or video conferences 
 
-**Lab:** George Ni 
+**Lab:** Gwen Ellis 
 211 Marsh Life Science   
-[gni@uvm.edu](mailto:gni@uvm.edu)   
+[gni@uvm.edu](mailto:Gwen.Ellis@uvm.edu)   
 By appointment, in-person meetings or video conferences 
 
 
@@ -54,7 +54,7 @@ Once we finish with the preliminaries, the format for the lecture each day is si
 ## Lab Activities
 Each week, there will be a programming assignment to go along with the lecture. Your primary activity in the laboratory section will be to do this assignment. Using the lab time this way forces you to set aside time each week to get learn the language and get the coding done, minimizes your time spent coding outside of class, and gives you the benefit of being able to ask for help from George and from your fellow students.
 
-George will begin each class with a brief lecture presentation and demonstration, which will complement the lecture presentations for the week. They will provide overview of the assignment, and offer a few suggestions or tips for how to code the exercise. 
+Gwen will begin each class with a brief lecture presentation and demonstration, which will complement the lecture presentations for the week. They will provide overview of the assignment, and offer a few suggestions or tips for how to code the exercise. 
 
 
 
@@ -63,7 +63,7 @@ George will begin each class with a brief lecture presentation and demonstration
 * Attend nearly all of the lectures and lab meetings
 * Do the coding exercises in class when they are assigned
 * Regularly update your course webpage with completed and partially completed assignments
-* **Complete the assignments in time for the Portfolio Checks (8 February, 8 March, and 12 April), so that your final course grade will not be lowered!**
+* **Complete the assignments in time for the Portfolio Checks (10 February, 17 March, and 14 April), so that your final course grade will not be lowered!**
 * Study the code of your classmates on their webpages to see how they have solved the same problems you are working on
 * Annotate your code so it is useful to you and others
 * Surf the internet to find solutions to programming problems
@@ -78,8 +78,8 @@ Each week you will attend two coding lectures and then attend the lab section to
 All students start out the class with a grade of "A". To maintain this as your final grade, you will need to:
 
 - attend the majority of lectures and weekly labs (attendance will be recorded for labs).
-- have your portfolio of completed homeworks posted on your website and up-to-date before each of the 3 portfolio checks (5 February, 5 March, and 9 April). Each missed deadline lowers your final course grade by half a grade (1 missed deadline A to A-, 2 missed deadines A to B+, 3 missed deadlines A to B).
-- have all of your portfolio assignments posted by the final deadline of 5:00 pm EST on Thursday 8 May, which is one week after the last class meeting.
+- have your portfolio of completed homeworks posted on your website and up-to-date before each of the 3 portfolio checks (10 February, 17 March, and 14 April). Each missed deadline lowers your final course grade by half a grade (1 missed deadline A to A-, 2 missed deadines A to B+, 3 missed deadlines A to B).
+- have all of your portfolio assignments posted by the final deadline of 5:00 pm EST on Thursday 13 May, which is one week after the last class meeting.
 
 
 

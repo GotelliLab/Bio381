@@ -101,6 +101,5 @@ ___
 
 Student  | GitHub and Portfolio Links | Fun Fact
 ------------- | -------------- | ------------- 
-
-Nick Gotelli | [GitHub](https://xgithub.com/GotelliLab)  [Portfolio](http://www.uvm.edu/~ngotelli/homepage.html) | For the past 40 years, I have owned and raised pure-bred, show-quality chow chows.
+Nick Gotelli | [GitHub](https://github.com/GotelliLab)  [Portfolio](http://www.uvm.edu/~ngotelli/homepage.html) | For the past 40 years, I have owned and raised pure-bred, show-quality chow chows.
 George Ni | [GitHub](https://xgithub.com/georgeni2442) [Portfolio](https://xgeorgeni2442.github.io/TestRepo) | I used to train birds for falconry and science shows.
