@@ -1518,7 +1518,7 @@ is helpful to know for further installation).</p>
 </div>
 <div id="installing-r" class="section level2">
 <h2>Installing R</h2>
-<p>Follow this link: <a href="http://lib.stat.cmu.edu/R/CRAN/" class="uri">http://lib.stat.cmu.edu/R/CRAN/</a> and choose your platform
+<p>Follow this link: <a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a> and choose your platform
 (Windows, Mac, or Linux). The latest version of R (29 December 2026) is
 4.6.2 (“Diversified Portfolio”).</p>
 <p><strong>If you already have R and RStudio installed</strong>,
@@ -1538,9 +1538,9 @@ list of your current packages:</p>
 <pre class="r"><code>ip &lt;- as.data.frame(installed.packages(fields = &quot;URL&quot;), stringsAsFactors = FALSE)
 ip &lt;- ip[is.na(ip$Priority), ]   # drop base/recommended
 saveRDS(ip, &quot;~/pkgs_old.rds&quot;)</code></pre>
-<p>Now go to the CRAN webpage (<a href="https://ftp2.osuosl.org/pub/cran/" class="uri">https://ftp2.osuosl.org/pub/cran/</a>) and install the
-latest version of R (or one of the older versions if you have an old Mac
-that can’t be updated for the latest OS).</p>
+<p>Now go to the CRAN webpage (<a href="https://cran.r-project.org/" class="uri">https://cran.r-project.org/</a>) and install the latest
+version of R (or one of the older versions if you have an old Mac that
+can’t be updated for the latest OS).</p>
 <p>Once you have installed the latest version of R, go to the console
 window in RStudio and restore your packages:</p>
 <pre class="r"><code>p &lt;- readRDS(&quot;~/pkgs_old.rds&quot;)
